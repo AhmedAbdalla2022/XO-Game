@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X O Game</title>
+    <!-- tailwind -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="text-center ">
+
+    <div class="game w-screen h-full">
+
+        <div class="title bg-sky-950 w-100 md:w-150 mx-auto my-10 py-5 text-gray-300 text-2xl font-semibold"><span>X O </span>Game</div>
+
+        <div class="game-boxs container mx-auto grid grid-cols-3 gap-2 justify-items-center h-100 w-100 md:w-150 md:h-150">
+
+            <div class="box w-30 h-30 md:w-45 md:h-45 bg-sky-800 text-8xl md:py-6 text-gray-300 hover:bg-sky-950 hover:cursor-pointer font-extrabold" id="box1" onclick="game(this.id)"></div>
+            <div class="box w-30 h-30 md:w-45 md:h-45 bg-sky-800 text-8xl md:py-6 text-gray-300 hover:bg-sky-950 hover:cursor-pointer font-extrabold" id="box2" onclick="game(this.id)"></div>
+            <div class="box w-30 h-30 md:w-45 md:h-45 bg-sky-800 text-8xl md:py-6 text-gray-300 hover:bg-sky-950 hover:cursor-pointer font-extrabold" id="box3" onclick="game(this.id)"></div>
+            <div class="box w-30 h-30 md:w-45 md:h-45 bg-sky-800 text-8xl md:py-6 text-gray-300 hover:bg-sky-950 hover:cursor-pointer font-extrabold" id="box4" onclick="game(this.id)"></div>
+            <div class="box w-30 h-30 md:w-45 md:h-45 bg-sky-800 text-8xl md:py-6 text-gray-300 hover:bg-sky-950 hover:cursor-pointer font-extrabold" id="box5" onclick="game(this.id)"></div>
+            <div class="box w-30 h-30 md:w-45 md:h-45 bg-sky-800 text-8xl md:py-6 text-gray-300 hover:bg-sky-950 hover:cursor-pointer font-extrabold" id="box6" onclick="game(this.id)"></div>
+            <div class="box w-30 h-30 md:w-45 md:h-45 bg-sky-800 text-8xl md:py-6 text-gray-300 hover:bg-sky-950 hover:cursor-pointer font-extrabold" id="box7" onclick="game(this.id)"></div>
+            <div class="box w-30 h-30 md:w-45 md:h-45 bg-sky-800 text-8xl md:py-6 text-gray-300 hover:bg-sky-950 hover:cursor-pointer font-extrabold" id="box8" onclick="game(this.id)"></div>
+            <div class="box w-30 h-30 md:w-45 md:h-45 bg-sky-800 text-8xl md:py-6 text-gray-300 hover:bg-sky-950 hover:cursor-pointer font-extrabold" id="box9" onclick="game(this.id)"></div>
+        </div>
+        
+    </div>
+
+    
+
+    <script src="main.js"></script>
+</body>
+</html>
